@@ -17,14 +17,13 @@
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI%20Agents-7C3AED?style=for-the-badge)![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ## 🚀 Featured Project
 
 ### VIIT - AI Admission Enquiry Agent
 
-An AI-powered college admission enquiry and student lead management system built using n8n, Google Gemini, Google Sheets, and JavaScript.
+An AI-powered college admission enquiry and student lead management system built using n8n, Google Gemini, and Google Sheets, with AI-assisted JavaScript for workflow logic.
 
 **Key Features:**
 
