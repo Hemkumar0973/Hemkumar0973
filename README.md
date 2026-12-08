@@ -1,16 +1,59 @@
-## Hi there 👋
 
-<!--
-**Hemkumar0973/Hemkumar0973** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm HemKumar 👋
 
-Here are some ideas to get you started:
+### Aspiring AI Automation Developer | AI Agents | n8n
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🎓 B.Tech graduate in Computer Science and Engineering.
+- 🤖 Passionate about AI agents and workflow automation.
+- 🔧 Building practical AI-powered automation solutions.
+- 🌱 Currently improving my AI automation and API integration skills.
+- 💼 Open to entry-level AI automation opportunities.
+- 📍 Hyderabad, India.
+
+## 🛠️ Technical Skills
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+## 🚀 Featured Project
+
+### VIIT - AI Admission Enquiry Agent
+
+An AI-powered college admission enquiry and student lead management system built using n8n, Google Gemini, Google Sheets, and JavaScript.
+
+**Key Features:**
+
+- AI-powered admission enquiry chatbot
+- English, Telugu, and Roman Telugu support
+- Dynamic Google Sheets knowledge base
+- Student lead collection and validation
+- Consent-based lead registration
+- Duplicate lead prevention
+- Automated workflow integration
+
+[View Project Repository](https://github.com/Hemkumar0973/viit-admission-ai-agent)
+
+## 📚 Currently Learning
+
+- Advanced n8n workflow automation
+- AI agent development
+- REST APIs and Webhooks
+- Prompt engineering
+- Business process automation
+
+## 🎯 Career Goal
+
+To build reliable AI-powered automation solutions that simplify business processes and solve real-world problems.
+
+## 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hemkumar-k/)
+
+---
+
+**Learning continuously. Building practical solutions. Growing through projects.**
